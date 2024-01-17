@@ -7,4 +7,4 @@ We have three linear stages for moving the axes along X, Y, and Z directions. We
 ## Thorlabs S120C - Standard Photodiode Power Sensor
 
 ## Thorlabs PM320E
-
+The PM320E Benchtop Optical Power and Energy Meter is specifically engineered for precise measurements of optical power emitted by laser light or other sources of monochromatic or near-monochromatic light. Additionally, it excels in accurately gauging the energy output of pulsed light sources.[[2]](https://github.com/weedu34/Diffraction_Effeciency/wiki/Reference)
