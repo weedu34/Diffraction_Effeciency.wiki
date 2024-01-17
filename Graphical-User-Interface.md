@@ -48,3 +48,9 @@ Adjacent to the buttons, a text input field allows users to enter the desired st
 
 #### Special Functionality
 Notably, if the Forward Z-axis button is pressed without entering a step size, the system retrieves and displays the current position of the Z-axis.
+
+### Sensor Measurement Button
+The sensor measurement button is used to measure the values of two photodiode power sensors which are connected to the Thorlabs PM320E - Dual-Channel Benchtop Power and Energy Meter Console. Upon pressing the Sensor Measurement button, the system triggers the Thorlabs PM320E console to measure and retrieve the values from the connected photodiode power sensors. The console, designed for dual-channel measurements, ensures accurate and concurrent data acquisition from both sensors.
+
+### Coordinate button
+The Coordinate button plays a crucial role in storing the current positions of the x and y-axes, as well as the aperture size. These coordinates are then saved within a Python list named Coordinates.pkl for subsequent processing. When the user moves the x and y-axes to desired positions (e.g., x1y1, x2y2, x3y3, x4y4), pressing the Coordinate button triggers the storage of separate values for each coordinate. Each press of the button updates the Coordinates.pkl list with the latest set of coordinates, facilitating organized data management. The Coordinates.pkl list serves as a repository for the stored coordinates. It is regularly updated each time the Coordinate button is pressed, ensuring that the most recent data is available for further analysis and processing.
