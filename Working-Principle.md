@@ -19,6 +19,20 @@ In this section, we will highlight the workings of our GUI.
 |**Figure 2: Graphical User Interface**|
 
 
+Figure 2 provides a visual representation of the Graphical User Interface (GUI) employed in our project. This interface plays a central role in facilitating key functionalities related to the definition of the area of interest for diffraction efficiency assessment.
+
+### X-axis Tab Interface
+Within the X-Axis tab, you'll find two buttons: Forward X-axis and Backward X-axis, accompanied by a text input for specifying the step size (in millimeters) for X-axis movement.
+#### Forward X-axis Button
+The Forward X-axis button is designed to shift the X-axis from its current position by the entered step size in the forward direction.
+
+#### Backward X-axis Button
+Similarly, the Backward X-axis button functions identically to the Forward X-axis button but operates in the backward direction.
+#### Step Size Input
+Adjacent to the buttons, a text input field allows users to enter the desired step size for X-axis movement.
+
+#### Special Functionality
+Notably, if the Forward X-axis button is pressed without entering a step size, the system retrieves and displays the current position of the X-axis.
 
 
 
