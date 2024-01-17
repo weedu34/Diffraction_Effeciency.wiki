@@ -20,7 +20,7 @@ Similarly, the Backward X-axis button functions identically to the Forward X-axi
 Adjacent to the buttons, a text input field allows users to enter the desired step size for X-axis movement.
 
 #### Special Functionality
-Notably, if the Forward X-axis button is pressed without entering a step size, the system retrieves and displays the current position of the X-axis. Also, You can see the current value of the X-axis in the X-Axis Tab.
+Notably, if the Forward X-axis button is pressed without entering a step size, the system retrieves and displays the current position of the X-axis. Also, You can see the current value of the X-axis in the X-Axis Tab. You must press the enter button after entering the step size value.
 
 ### Y-axis Tab Interface
 Within the Y-axis tab, you'll find two buttons: Forward Y-axis and Backward Y-axis, accompanied by a text input for specifying the step size (in millimeters) for Y-axis movement.
@@ -34,7 +34,7 @@ Adjacent to the buttons, a text input field allows users to enter the desired st
 
 #### Special Functionality
 Notably, if the Forward Y-axis button is pressed without entering a step size, the system retrieves and displays the current position of the Y-axis.
-
+Also, You can see the current value of the Y-axis in the Y-Axis Tab. You must press the enter button after entering the step size value.
 
 ### Z-axis Tab Interface
 Within the Z-axis tab, you'll find two buttons: Forward Z-axis and Backward Z-axis, accompanied by a text input for specifying the step size (in millimeters) for Z-axis movement.
@@ -47,7 +47,7 @@ Similarly, the Backward Z-axis button functions identically to the Forward Z-axi
 Adjacent to the buttons, a text input field allows users to enter the desired step size for Z-axis movement.
 
 #### Special Functionality
-Notably, if the Forward Z-axis button is pressed without entering a step size, the system retrieves and displays the current position of the Z-axis.
+Notably, if the Forward Z-axis button is pressed without entering a step size, the system retrieves and displays the current position of the Z-axis. Also, You can see the current value of the Z-axis in the Z-Axis Tab. You must press the enter button after entering the step size value.
 
 ### Sensor Measurement Button
 The sensor measurement button is used to measure the values of two photodiode power sensors which are connected to the Thorlabs PM320E - Dual-Channel Benchtop Power and Energy Meter Console. Upon pressing the Sensor Measurement button, the system triggers the Thorlabs PM320E console to measure and retrieve the values from the connected photodiode power sensors. The console, designed for dual-channel measurements, ensures accurate and concurrent data acquisition from both sensors.
