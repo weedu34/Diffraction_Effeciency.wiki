@@ -1,15 +1,25 @@
 # Working Principle
+This section provides insights into the working principles of our algorithm developed in Python for calculating diffraction efficiency.
 
+## Overview
+The algorithm aims to determine diffraction efficiency through a series of computational steps implemented in Python. This section outlines the key concepts and methodologies behind our approach.
 
-
-| ![Working Principle](https://github.com/weedu34/Diffraction_Effeciency/blob/main/Working_Principle.jpeg)|
+| ![Working Principle](https://github.com/weedu34/Diffraction_Effeciency/blob/main/Working_Principle.png)|
 | :--: |
 |**Figure 1: Working Principle**|
 
+Figure 1 illustrates the foundational steps in our algorithm's working principle. Initially, our focus is on establishing the area of interest, a crucial step in determining diffraction efficiency. This involves the calculation of four boundary coordinates, facilitated by an intuitive Graphical User Interface (GUI). This process results in the computation of four boundary coordinates, providing a precise definition of the area under consideration. Within this defined area, we have strategically positioned one of our two photodiode power sensors. These sensors play a pivotal role in the efficiency calculation process. To comprehensively assess the diffraction efficiency across the specified area, the photodiode sensor undergoes controlled movements in both the x and y directions. This movement is facilitated by PI stages, allowing precise positioning within the defined region. As the sensor traverses the area of interest, data on diffraction efficiency is continuously collected. By systematically exploring the entire region, our algorithm derives a comprehensive understanding of efficiency variations across the specified area.
 
-
+## Graphical User Interface (GUI)
+In this section, we will highlight the workings of our GUI.
 
 
 | ![Graphical User Interface](https://github.com/weedu34/Diffraction_Effeciency/blob/main/GUI.png)|
 | :--: |
 |**Figure 2: Graphical User Interface**|
+
+
+
+
+
+
