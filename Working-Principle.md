@@ -23,3 +23,6 @@ Figure 1 illustrates the foundational steps in our algorithm's working principle
 | ![Axes Movement](https://github.com/weedu34/Diffraction_Effeciency/blob/main/Axes_Movement.png)|
 | :--: |
 |**Figure 2: Axes Movement**|
+
+## Notes
+* step sizes are in milimeters
