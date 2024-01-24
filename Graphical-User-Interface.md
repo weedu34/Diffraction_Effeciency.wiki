@@ -74,5 +74,5 @@ The DOE Measurement button is employed to measure sensor values within a designa
 - The Diffraction Optical Element (DOE) is installed for this particular measurement step.
 - Sensor must be at x1y1 point.
 
-### Scan AOI button
-Users select and store specific coordinates (x1y1, x2y2, x3y3, x4y4) using the Coordinate button. Upon pressing the SCAN AOI button, the system retrieves the stored coordinates from the Coordinates.pkl list. It then systematically scans the entire area within the specified coordinates. At each step of the scan, the system collects and records the values of the sensors. These values provide insights into the variations in sensor readings across the defined area. The acquired sensor values during the scan are logged or recorded in the Python list for further analysis, visualization, or any subsequent processing steps.
+### Efficiency Measurement
+The Efficiency Measurement button in our Graphical User Interface (GUI) signifies the culmination of the algorithmic process. When activated, this button displays the calculated efficiency achieved through the entire algorithm. The efficiency value represents the outcome of the comprehensive analysis, taking into account factors such as aperture size, and the influence of the Diffraction Optical Element (DOE). This final step provides users with a quantitative measure of the efficiency of the optical system under consideration, enabling a clear and concise assessment of its performance.
