@@ -26,19 +26,12 @@ Figure 1 illustrates the foundational steps in our algorithm's working principle
 
 8. The subsequent step involves the calculation of sensor values in the presence of the Diffraction Optical Element (DOE) using the DOE Measurement button on the GUI. The algorithm initiates the computation in a manner akin to the previously described steps, systematically measuring and capturing sensor values within the defined area. The acquired sensor values are then stored in the Python list named Measurement_DOE.pkl. This step is crucial for assessing how the presence of the Diffraction Optical Element influences and alters sensor readings.
 
-9.Once the calculations for sensor values in the reference (without DOE) and sensor values in the presence of DOE are completed and stored in their respective lists, the next crucial step is to calculate the efficiency. This calculation is performed using a straightforward formula:
-
-\text{Efficiency} = \frac{\sum_{i=1}^{n} \text{Sensor Values in Reference}_i}{\sum_{j=1}^{m} \text{Sensor Values in DOE}_j}
+9. Once the calculations for sensor values in the reference (without DOE) and sensor values in the presence of DOE are completed and stored in their respective lists, the next crucial step is to calculate the efficiency. This calculation is performed using a straightforward formula[[3]](https://github.com/weedu34/Diffraction_Effeciency/wiki/Reference):
 
 
-​
- ```math
-
-T = \sin^2(Γ/2)
-
+```math
+\text{Efficiency} = \frac{\sum SensorValues^{Ref}}{\sum SensorValues^{DOE}}
 ```
-
-
 
 ## Notes
 ### Unit of Measurement:
