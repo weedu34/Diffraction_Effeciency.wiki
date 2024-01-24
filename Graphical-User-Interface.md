@@ -9,6 +9,13 @@ In this section, we will highlight the workings of our GUI.
 
 Figure 2 provides a visual representation of the Graphical User Interface (GUI) employed in our project. This interface plays a central role in facilitating key functionalities related to the definition of the area of interest for diffraction efficiency assessment.
 
+### Input parameters
+#### Wavelength
+The wavelength serves as the initial input parameter for the efficiency calculation process. This parameter is a fundamental aspect of optical measurements and is specifically expressed in nanometers (nm).
+
+#### Aperture
+The aperture size represents the second critical input parameter in our algorithm, and it is denoted in millimeters. The aperture size directly determines the step sizes along the X and Y axes when the algorithm commences the process of capturing sensor values in both reference measurement and DOE measurement.
+
 ### X-axis Tab Interface
 Within the X-Axis tab, you'll find two buttons: Forward X-axis and Backward X-axis, accompanied by a text input for specifying the step size (in millimeters) for X-axis movement.
 #### Forward X-axis Button
@@ -54,6 +61,18 @@ The sensor measurement button is used to measure the values of two photodiode po
 
 ### Coordinate button
 The Coordinate button plays a crucial role in storing the current positions of the x and y-axes, as well as the aperture size. These coordinates are then saved within a Python list named **Coordinates.pkl** for subsequent processing. When the user moves the x and y-axes to desired positions (e.g., x1y1, x2y2, x3y3, x4y4), pressing the Coordinate button triggers the storage of separate values for each coordinate. Each press of the button updates the Coordinates.pkl list with the latest set of coordinates, facilitating organized data management. The Coordinates.pkl list serves as a repository for the stored coordinates. It is regularly updated each time the Coordinate button is pressed, ensuring that the most recent data is available for further analysis and processing.
+
+### Reference Measurement:
+The Reference Measurement button serves a specific purpose in the efficiency calculation process. This functionality is executed without the presence of the Diffraction Optical Element (DOE). The algorithm measures the sensor values within the selected area without the involvement of the Diffraction Optical Element.
+#### Notes 
+- The DOE is not inserted in this step.
+- Sensor must be at x1y1 point.
+
+### DOE Measurement
+The DOE Measurement button is employed to measure sensor values within a designated area, and the acquired data is stored in the Python list named **Measurement_DOE.pkl**. The algorithm measures sensor values within the selected area, considering the presence and influence of the DOE.
+#### Notes 
+- The Diffraction Optical Element (DOE) is installed for this particular measurement step.
+- Sensor must be at x1y1 point.
 
 ### Scan AOI button
 Users select and store specific coordinates (x1y1, x2y2, x3y3, x4y4) using the Coordinate button. Upon pressing the SCAN AOI button, the system retrieves the stored coordinates from the Coordinates.pkl list. It then systematically scans the entire area within the specified coordinates. At each step of the scan, the system collects and records the values of the sensors. These values provide insights into the variations in sensor readings across the defined area. The acquired sensor values during the scan are logged or recorded in the Python list for further analysis, visualization, or any subsequent processing steps.
