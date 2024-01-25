@@ -4,7 +4,7 @@ In this section, we will highlight the workings of our GUI.
 
 | ![Graphical User Interface](https://github.com/weedu34/Diffraction_Effeciency/blob/main/GUI.png)|
 | :--: |
-|**Figure 2: Graphical User Interface**|
+|**Figure 1: Graphical User Interface**|
 
 
 Figure 2 provides a visual representation of the Graphical User Interface (GUI) employed in our project. This interface plays a central role in facilitating key functionalities related to the definition of the area of interest for diffraction efficiency assessment.
